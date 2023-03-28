@@ -24,4 +24,3 @@ Make it look like this...
 5. Refresh page and click on your gizmo link :)
 
 ![](https://github.com/furlan-lab/Code-Library/blob/main/SetUp/Screen%20Shot%202022-06-28%20at%2011.23.26%20AM.png)
-)
