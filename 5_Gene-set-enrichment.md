@@ -2,7 +2,7 @@ Gene set enrichment is a widely used analysis to get a sense of what cells are d
 
 # Tutorials
 
-[clusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/index.html): 
+[clusterProfiler](https://yulab-smu.top/biomedical-knowledge-mining-book/index.html)
 
 [piano](https://varemo.github.io/piano/)
 
