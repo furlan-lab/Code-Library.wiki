@@ -14,6 +14,29 @@ Heatmaps are widely used to present matrix based data. Seurat and monocle do not
 
 [Single Cell Heatmap](https://divingintogeneticsandgenomics.rbind.io/post/enhancement-of-scrnaseq-heatmap-using-complexheatmap/)
 
+
+Pseduobulk heatmap
+
+```
+seu_avg<-AverageExpression(seurat_object, assay ="RNA", group.by = "seurat_clusters")
+
+#subset by genes you want to look at
+
+genes<-c("Foxp3", "Tcf7", "Tbx21")
+
+mat <- seu_avg[[1]][genes,] %>% as.matrix()
+mat<- t(scale(t(mat)))
+
+h_cols <-rev(brewer.pal(name = "RdYlBu", n = 7))
+
+quantile(mat, c(0.1, 0.2, 0.4, 0.5, 0.6, 0.8, 0.9))
+col_fun = circlize::colorRamp2(quantile(mat, c(0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)), h_cols)
+
+Heatmap(mat, name = "RNA",  col =col_fun, row_names_gp = gpar(fontsize = 12), column_names_gp = gpar(fontsize = 16), column_names_rot = -90, cluster_columns =T, width = 100, cluster_rows = T, show_column_dend = T, show_row_dend = T)
+
+```
+
+
 ## Bar Plots
 
 
