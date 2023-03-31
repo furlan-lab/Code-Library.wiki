@@ -10,8 +10,31 @@ Gene set enrichment is a widely used analysis to get a sense of what cells are d
 
 [fgsea](https://crazyhottommy.github.io/scRNA-seq-workshop-Fall-2019/scRNAseq_workshop_3.html)
 
+# Visualizing individual MSigDB gene sets
 
-# Using GSEA to compare terms across seurat_clusters
+```
+library(ArchR)
+library(msigbr)
+library(Seurat)
+library(scCustomize)
+
+rna_cols<-paletteContinuous(n=8)[c(1:3, 6:8)]
+
+#get gene ontology biological process collection
+msig<-msigdbr(subcategory = "GO:BP")
+
+#find term for extracellular matrix
+msig$gs_name[grep("EXTRACELLULAR_MATRIX",msig$gs_name)] %>% unique()
+
+#get ecm gene list
+ecm<-msig[msig$gs_name == "GOBP_REGULATION_OF_EXTRACELLULAR_MATRIX_ORGANIZATION",]$gene_symbol
+
+seurat_object<-AddModuleScore(seurat_object, features = list(ecm), name = "ecm")
+FeaturePlot_scCustom(seurat_object, features = "ecm1")+scale_color_gradientn(colors = rna_cols)
+```
+
+
+# Using GSEA to compare terms across seurat clusters
 
 ```
 library(Seurat)
