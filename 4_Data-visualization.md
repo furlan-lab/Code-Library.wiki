@@ -10,7 +10,7 @@
 
 Heatmaps are widely used to present matrix based data. Seurat and monocle do not provide simple methods to create heat maps, all though they are frequently used in publications. Below are tutorials and example code for single cell and pseudobulk heat maps.
 
-### tutorials
+### Tutorials
 
 [Heatmap basics](https://jokergoo.github.io/ComplexHeatmap-reference/book/index.html)
 
