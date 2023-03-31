@@ -25,4 +25,10 @@ Make it look like this...
 
 ![](https://github.com/furlan-lab/Code-Library/blob/main/SetUp/Screen%20Shot%202022-06-28%20at%2011.23.26%20AM.png)
 
-6. Start using Rstudio! 
+6. Start using Rstudio! Click on these dots to navigate to the cluster.
+![](https://github.com/furlan-lab/Code-Library/blob/main/photos/Screen%20Shot%202023-03-31%20at%203.21.06%20PM.png)
+
+Type in path to your labs 'fast' folder
+
+
+
