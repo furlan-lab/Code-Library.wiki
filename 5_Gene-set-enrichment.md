@@ -1,4 +1,4 @@
-Gene set enrichment is a widely used analysis to get a sense of what cells are doing. There are many packages out there so do this, so we listed the packages/tutorials we have tried and example code of what we frequently use. 
+Gene set enrichment is a widely used analysis to get a sense of what cells are doing. There are many packages out there, so we listed the packages/tutorials we have tried and example code of what we frequently use. 
 
 # Tutorials
 
