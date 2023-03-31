@@ -1,5 +1,3 @@
-We believe that data should be presented beautifully and be made easy to interpret. In that, colors should be distinct yet harmonious. Further, each figure you make should use the appropriate method of representation. 
-
 # Enhanced seurat plotting
 
 [scCustomize](https://samuel-marsh.github.io/scCustomize/)
@@ -23,7 +21,9 @@ Heatmaps are widely used to present matrix based data. Seurat and monocle do not
 
 Our package viewmastR provides a helpful function to generate beautiful and distinct colors quickly.
 
-``` cluster_cols <- viewmastR::sfc(n=10, scramble = F)``
+``` 
+   cluster_cols <- viewmastR::sfc(n=10, scramble = F)
+```
 
 We typically use these color palettes for different assays
 ``` 
