@@ -1,7 +1,7 @@
 Using Fred Hutch's cluster as a couple distinct advantages. You don't have download files to your local computer, and you can access your files from any computer (with VPN). 
 
 
-1. Get permission to rhino from SciComp
+1. Get permission to rhino from [SciComp](https://sciwiki.fredhutch.org/scicomputing/comp_index/)
 
 2. Run the following lines in terminal
 
