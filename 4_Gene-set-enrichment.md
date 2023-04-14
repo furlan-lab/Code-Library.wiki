@@ -78,7 +78,7 @@ enrich_markers<-function(cluster_id){
   # you will need to change species, category, and subcategory to which MSigDB gene set you want
   
   #this selected homo spaiens, gene ontology: biological process
-  m_t2g <- msigdbr(species = "Homo sapiens", category = "C5", subcategory = "GO:BP") %>% 
+  m_t2g <- msigdbr(species = "mouse", category = "C5", subcategory = "GO:BP") %>% 
   dplyr::select(gs_name, gene_symbol) 
 
   result <- enricher(gene =genes,
