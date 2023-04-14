@@ -14,7 +14,7 @@ Gene set enrichment is a widely used analysis to get a sense of what cells are d
 
 ```
 library(ArchR)
-library(msigbr)
+library(msigdbr)
 library(Seurat)
 library(scCustomize)
 
