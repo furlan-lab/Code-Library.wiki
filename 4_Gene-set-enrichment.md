@@ -60,6 +60,13 @@ results <- data.frame(cluster_id = character(),
 DefaultAssay(seurat_object)<-"RNA"
 markers<-FindAllMarkers(seurat_object)
 
+#remove ribosomal and mitochondrial genes, make the strings upper case for human data
+markers<- markers  %>%  dplyr::filter(!str_detect(gene ,"^Rpl")) %>%
+    dplyr::filter(!str_detect(gene, "^Rps"))%>%
+    dplyr::filter(!str_detect(gene, "^mt-"))
+
+
+
 # Loop through each cluster and gene set, and perform enrichment analysis
 
 enrich_markers<-function(cluster_id){
