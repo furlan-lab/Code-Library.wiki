@@ -64,7 +64,8 @@ markers<-FindAllMarkers(seurat_object)
 
 enrich_markers<-function(cluster_id){
   cluster_id <- cluster_id
-  marker_sub<-markers[markers$cluster == cluster_id,]
+  #make sure to select positive markers , 0.2 is a reasonable cutoff
+  marker_sub<-markers[markers$cluster == cluster_id & markers$avg_log2FC > 0.2,] 
   genes<-marker_sub$gene
   
   # you will need to change species, category, and subcategory to which MSigDB gene set you want
