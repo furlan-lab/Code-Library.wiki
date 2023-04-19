@@ -25,7 +25,6 @@ py_install("matplotlib") # Scrublet needs this
 py_install("scrublet")
 
 ```
-#Make Object
 read cell ranger output. i like to use the h5 file
 ```{r load data make assays}
 # Load the dataset
@@ -75,6 +74,6 @@ ggplot(seu@meta.data, aes(x = Doubletscore, stat(ndensity))) +
 
 
 # Manually set threshold at doublet score to 0.15
-seu@meta.data$Predicted_doublets <- ifelse(py$doublet_scores > 0.2, "Doublet","Singlet" )
+seu@meta.data$Predicted_doublets <- ifelse(py$doublet_scores > 0.15, "Doublet","Singlet" )
 table(seu@meta.data$Predicted_doublets)
 ```
