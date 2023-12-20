@@ -1,8 +1,11 @@
 # prepare your data
 1) Wherever your experiment is located, create a 'geo_upload' folder
 
-2) Copy filtered_featured_matrices or fastqs of sample runs to folder, make sure they have unique file names 
+2) Prepare single cell data
 
+Copy filtered_featured_matrices or fastqs of sample runs to folder, make sure they have unique file names 
+
+Then in R:
 ```
 meta<-seu@meta.data
 names(meta) # double check that you want to keep all the columns of your metadata, if not subset columns above
