@@ -26,6 +26,8 @@ sct_mat<-seu@assays$SCT@data %>% as.sparse()
 write.csv(sct_mat, file.path("geo_upload/rna_counts_processed.csv"))
 ```
 
+# upload
+
 4) Go here: https://www.ncbi.nlm.nih.gov/geo/info/seq.html and click on 
 <img width="369" alt="image" src="https://github.com/furlan-lab/Code-Library/assets/94873838/34bb0d00-ab27-4316-8f30-52be206e44bc">
 
