@@ -3,9 +3,7 @@
 
 2) Prepare single cell data
 
-Copy filtered_featured_matrices or fastqs of sample runs to folder, make sure they have unique file names 
-
-Then in R:
+in R:
 ```
 meta<-seu@meta.data
 names(meta) # double check that you want to keep all the columns of your metadata, if not subset columns above
@@ -25,6 +23,12 @@ sct_mat<-seu@assays$SCT@data %>% as.sparse()
 
 write.csv(sct_mat, file.path("geo_upload/rna_counts_processed.csv"))
 ```
+
+Copy cellranger bams or fastqs of sample runs to folder, make sure they have unique file names.
+
+<img width="724" alt="image" src="https://github.com/furlan-lab/Code-Library/assets/94873838/ba207bf7-94db-479d-87f6-303b965256ed">
+
+If you have something like this, then your folder is ready!
 
 # upload
 
@@ -75,10 +79,13 @@ md5sum rna_counts_processed.csv
 md5sum metadata.csv
 #returned this: edfeaa082abe9797b4033be75dd905da 
 ```
+9) Insert md5sum values in sheet 2 of GEO metadata excel spreadsheet
+
+<img width="936" alt="image" src="https://github.com/furlan-lab/Code-Library/assets/94873838/30f656c3-1769-43ff-8f3e-df0ad5cc7025">
 
 
-
-9) navigate here
+10) navigate to GEO submission page and select:
 <img width="806" alt="image" src="https://github.com/furlan-lab/Code-Library/assets/94873838/20dbd3f0-9d6f-423f-98b6-211e154c21a8">
 
+12)
 
